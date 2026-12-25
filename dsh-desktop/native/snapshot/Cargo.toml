@@ -3,7 +3,7 @@ name = "dsh-snapshot-native"
 version = "0.1.0"
 edition = "2021"
 description = "DSH Desktop 快照管理器引擎（.dsh 目录 git 式增量备份：内容寻址去重 / 快照树 / 分支 / 恢复）"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 
 [lib]
 crate-type = ["cdylib"]

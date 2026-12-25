@@ -7,7 +7,7 @@
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
 [![Stars](https://img.shields.io/github/stars/Ebony-Vinyl/EAC-Desktop?style=for-the-badge&label=Star&color=4b6fff)](https://github.com/Ebony-Vinyl/EAC-Desktop)
-[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 [![QQ](https://img.shields.io/badge/QQ-521373108-blue?logo=qq)](https://qm.qq.com/q/fWtvVCPk08)
 [![Discord](https://img.shields.io/badge/Discord-DSH--EAC-5865f2?logo=discord)](https://discord.com/invite/kY48Ah8h)
@@ -297,7 +297,7 @@ node scripts/plugin-sync.mjs validate
 
 ## 许可与致谢
 
-EAC 使用 [MIT License](LICENSE)。感谢 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)、[dsh-dpx](https://github.com/T-Auto/dsh-dpx)、Tauri，以及所有插件、皮肤、平台与文档贡献者。
+EAC 上游代码与文档按 [MIT License](LICENSE-UPSTREAM-MIT) 授权；本 fork 的附加修改、打包配置与发行说明按 [MITNC-1.0](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）发布，详见 [NOTICE.md](NOTICE.md)。感谢 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)、[dsh-dpx](https://github.com/T-Auto/dsh-dpx)、Tauri，以及所有插件、皮肤、平台与文档贡献者。
 
 第三方组件保留各自版权与许可。皮肤来源中包含 CC BY-NC-SA 4.0 内容，使用与再分发须遵守对应组件的许可条款。
 

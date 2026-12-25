@@ -3,6 +3,7 @@ name = "eac-launcher"
 version = "0.1.0"
 description = "EAC Launcher"
 edition = "2021"
+license = "LicenseRef-MITNC-1.0"
 default-run = "eac-launcher"
 
 [lib]

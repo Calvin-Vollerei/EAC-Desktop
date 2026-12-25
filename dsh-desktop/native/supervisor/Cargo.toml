@@ -3,7 +3,7 @@ name = "dsh-supervisor-native"
 version = "0.1.0"
 edition = "2021"
 description = "DSH Desktop Supervisor 的 OS 级进程围栏（Win32 Job Object）与流式 SHA-256"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 
 [lib]
 crate-type = ["cdylib"]

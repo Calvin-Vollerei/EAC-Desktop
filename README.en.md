@@ -7,7 +7,7 @@
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
 [![Stars](https://img.shields.io/github/stars/Ebony-Vinyl/EAC-Desktop?style=for-the-badge&label=Star&color=4b6fff)](https://github.com/Ebony-Vinyl/EAC-Desktop)
-[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 [![QQ](https://img.shields.io/badge/QQ-521373108-blue?logo=qq)](https://qm.qq.com/q/fWtvVCPk08)
 [![Discord](https://img.shields.io/badge/Discord-DSH--EAC-5865f2?logo=discord)](https://discord.com/invite/kY48Ah8h)
@@ -313,7 +313,7 @@ Special thanks to [@Nuomi9](https://github.com/Nuomi9) for the macOS port ([PR #
 
 ## License and acknowledgements
 
-EAC uses the [MIT License](LICENSE). Thanks to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [dsh-dpx](https://github.com/T-Auto/dsh-dpx), Tauri, and every plugin, skin, platform and documentation contributor.
+EAC upstream code and documentation are licensed under the [MIT License](LICENSE-UPSTREAM-MIT). Additional modifications, packaging configuration, and release notes in this fork are licensed under [MITNC-1.0](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`); see [NOTICE.md](NOTICE.md). Thanks to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [dsh-dpx](https://github.com/T-Auto/dsh-dpx), Tauri, and every plugin, skin, platform and documentation contributor.
 
 Third-party components retain their own copyrights and licenses. Skin sources include CC BY-NC-SA 4.0 material; usage and redistribution must follow the relevant component terms.
 

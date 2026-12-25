@@ -3,6 +3,7 @@ name = "dsh-eac-tauri-shell"
 version = "6.1.0"
 description = "Deepseek Harness EAC — Tauri ShellHost PoC (ADR 0002 L1)"
 edition = "2021"
+license = "LicenseRef-MITNC-1.0"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
